@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E9D8FF"/>
+      <stop offset="45%" stop-color="#F7C6E0"/>
+      <stop offset="80%" stop-color="#FFB3D1"/>
+      <stop offset="100%" stop-color="#F48FB1"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7B2CBF"/>
+      <stop offset="55%" stop-color="#B0186E"/>
+      <stop offset="100%" stop-color="#C2133F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <path id="heart" d="M0,-6 C-4,-14 -16,-10 -14,-1 C-12,6 0,13 0,16 C0,13 12,6 14,-1 C16,-10 4,-14 0,-6 Z"/>
+    <path id="spark" d="M0,-12 C1.5,-3 3,-1.5 12,0 C3,1.5 1.5,3 0,12 C-1.5,3 -3,1.5 -12,0 C-3,-1.5 -1.5,-3 0,-12 Z"/>
+    <style>
+      .tw  { animation: tw 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .tw2 { animation-delay: .8s; }
+      .tw3 { animation-delay: 1.6s; }
+      .fl  { animation: fl 6s ease-in-out infinite; }
+      .fl2 { animation-delay: 2s; }
+      .fl3 { animation-delay: 4s; }
+      .cl  { animation: cl 14s ease-in-out infinite alternate; }
+      @keyframes tw { 0%,100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+      @keyframes fl { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+      @keyframes cl { from { transform: translateX(-20px); } to { transform: translateX(20px); } }
+      .name { font: 800 68px 'Segoe UI Rounded','Nunito','Quicksand','Segoe UI','Trebuchet MS',sans-serif; letter-spacing: 1px; }
+      .sub  { font: 600 22px 'Nunito','Quicksand','Segoe UI','Trebuchet MS',sans-serif; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#sky)"/>
+  <ellipse cx="600" cy="160" rx="430" ry="120" fill="url(#glow)"/>
+
+  <!-- clouds -->
+  <g class="cl" fill="#FFFFFF" opacity="0.75">
+    <g transform="translate(110,250)"><circle r="34"/><circle cx="40" cy="-14" r="40"/><circle cx="86" r="32"/><rect x="0" y="0" width="86" height="32"/></g>
+    <g transform="translate(980,262)"><circle r="28"/><circle cx="34" cy="-12" r="34"/><circle cx="72" r="26"/><rect x="0" y="0" width="72" height="26"/></g>
+  </g>
+  <g class="cl" fill="#FFFFFF" opacity="0.55" style="animation-direction: alternate-reverse">
+    <g transform="translate(860,60)"><circle r="20"/><circle cx="24" cy="-8" r="24"/><circle cx="50" r="18"/><rect x="0" y="0" width="50" height="18"/></g>
+    <g transform="translate(210,70)"><circle r="16"/><circle cx="20" cy="-7" r="20"/><circle cx="40" r="15"/><rect x="0" y="0" width="40" height="15"/></g>
+  </g>
+
+  <!-- floating hearts -->
+  <g class="fl"><use href="#heart" transform="translate(120,120) scale(1.6)" fill="#DC143C" opacity=".85"/></g>
+  <g class="fl fl2"><use href="#heart" transform="translate(1080,110) scale(1.9)" fill="#9B5DE5" opacity=".8"/></g>
+  <g class="fl fl3"><use href="#heart" transform="translate(1010,210) scale(1.1)" fill="#FF6FA5" opacity=".9"/></g>
+  <g class="fl fl2"><use href="#heart" transform="translate(205,205) scale(1)" fill="#B57EDC" opacity=".85"/></g>
+  <g class="fl fl3"><use href="#heart" transform="translate(330,52) scale(.8)" fill="#E0457B" opacity=".7"/></g>
+  <g class="fl"><use href="#heart" transform="translate(890,280) scale(.8)" fill="#C2133F" opacity=".7"/></g>
+
+  <!-- sparkles -->
+  <use href="#spark" class="tw"     transform="translate(60,50)"   fill="#FFFFFF"/>
+  <use href="#spark" class="tw tw2" transform="translate(300,270)" fill="#FFFFFF"/>
+  <use href="#spark" class="tw tw3" transform="translate(420,40)"  fill="#F3E8FF"/>
+  <use href="#spark" class="tw"     transform="translate(760,36)"  fill="#FFFFFF"/>
+  <use href="#spark" class="tw tw2" transform="translate(1140,40)" fill="#FFFFFF"/>
+  <use href="#spark" class="tw tw3" transform="translate(1150,270)" fill="#F3E8FF"/>
+  <use href="#spark" class="tw"     transform="translate(700,290)" fill="#FFFFFF"/>
+  <use href="#spark" class="tw tw2" transform="translate(40,180)"  fill="#FFFFFF"/>
+  <circle class="tw tw3" cx="520" cy="285" r="3" fill="#FFFFFF"/>
+  <circle class="tw"     cx="950" cy="160" r="3" fill="#FFFFFF"/>
+  <circle class="tw tw2" cx="250" cy="140" r="2.5" fill="#FFFFFF"/>
+  <circle class="tw tw3" cx="1110" cy="180" r="2.5" fill="#FFFFFF"/>
+
+  <!-- text -->
+  <text x="600" y="168" text-anchor="middle" class="name" fill="#FFFFFF" opacity=".9" transform="translate(3,4)">Namrata Pathak</text>
+  <text x="600" y="168" text-anchor="middle" class="name" fill="url(#title)">Namrata Pathak</text>
+  <text x="600" y="218" text-anchor="middle" class="sub" fill="#7B2CBF">✧ TECH + AI HYBRID · ML PIPELINES · REAL-WORLD IMPACT ✧</text>
+</svg>
